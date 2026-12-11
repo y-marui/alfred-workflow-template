@@ -1,3 +1,6 @@
+---
+description: "テンプレートのファイル単位の依存関係（エントリポイント、呼び出しの流れ、モジュールごとの import 元）と、新しいワークフローを作るときに差し替えるファイルの一覧。コードを探索・変更する前と、ワークフローをテンプレートから派生させるときに読む。"
+---
 # File Map
 
 > File-level dependency map for the alfred-workflow-template.
