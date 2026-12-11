@@ -1,3 +1,6 @@
+---
+description: "Alfred Gallery の提出基準（署名・公証、アイコン、キーワード、category、README の書式、スクリーンショットなど）に対するこのプロジェクトの対応状況チェックリスト。新しいワークフローをテンプレートから作った直後と、Gallery 提出を準備するときに読む。"
+---
 # Alfred Gallery Readiness
 
 Starting checklist for tracking this project's compliance with the

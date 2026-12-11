@@ -1,3 +1,6 @@
+---
+description: "テンプレートの Go 構成（cmd/example-alfred、internal/ の各層、依存の向き）、universal バイナリのパッケージング手順、Configuration Builder 変数の渡し方と prefs.plist・variables・default の関係を扱う。層の追加・変更や設定項目の追加をするときに読む。"
+---
 # Architecture
 
 ## Overview

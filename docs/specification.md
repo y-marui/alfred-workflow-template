@@ -1,3 +1,6 @@
+---
+description: "テンプレートの example コマンド（トリガー tpl）の動作、結果アイテムの項目、既定のショートカット一覧、データフロー、エラー処理、設定変数、性能などの制約を扱う。機能を追加・変更する前に、自分のワークフローの仕様へ書き換える元として読む。"
+---
 # Specification
 
 > Functional specification, behavior definition, and data flow for the
