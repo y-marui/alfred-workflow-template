@@ -109,7 +109,6 @@ alfred-workflow-template/
 | Document | Description |
 |---|---|
 | [docs/architecture.md](docs/architecture.md) | Module and layer design |
-| [docs/file-map.md](docs/file-map.md) | File-level dependency map |
 | [docs/specification.md](docs/specification.md) | Feature specification and data flow |
 | [docs/ui-design.md](docs/ui-design.md) | Alfred result item UI conventions |
 | [docs/configuration-builder.md](docs/configuration-builder.md) | This project's Configuration Builder settings |
