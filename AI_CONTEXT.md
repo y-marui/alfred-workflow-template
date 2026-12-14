@@ -26,7 +26,16 @@ Alfred ワークフロー開発の汎用知識（Configuration Builder の仕組
 詳細は `docs/alfred-workflow-notes/README.md` を参照。`info.plist` オブジェクトスキーマは
 `workflow-object-schema.md`（入口）と、種別ごとの `workflow-object-schema-*.md` に分かれている。
 
-不明点は `docs/dev-charter/CHARTER_INDEX.md` → 該当ファイルの順で参照する。
+## Charter Lookup
+
+作業の着手前に、次のいずれかに該当するか確認する。該当する場合は、編集の前に手順に従う。
+
+- UI・ローカライズ・CI/ワークフロー・リリース・依存関係・ライセンス・PR/ブランチ運用を変更する
+- 判断に迷う、または憲章に関係する不明点がある
+
+1. `docs/dev-charter/CHARTER_INDEX.md` を読み、該当トピックのファイルを特定する
+2. 特定したファイル（原則 1〜2 件）のみを読む
+3. 参照後にユーザーへ提案・確認を行う
 
 ---
 
